@@ -1,5 +1,7 @@
 Welcome to the kprofiler wiki!
 性能日志统计结果示例
+
+
 0 [481ms (9ms), 100%] - xxxx.saveActivityGoodsToEdit(java.lang.Long,java.util.List,java.util.List)
 +---0 [10ms, 2%, 2%] - xxxx..genActivityGoodsDTOList(java.util.List)
 `---18 [462ms, 96%, 96%] - xxxx..saveActivityGoodsToEdit(java.lang.Long,java.util.List,java.util.List)
