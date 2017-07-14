@@ -1,8 +1,7 @@
 Welcome to the kprofiler wiki!
 性能日志统计结果示例
-
-`
-0 [481ms (9ms), 100%] - xxxx.save(java.lang.Long,java.util.List,java.util.List)
+<p>
+  0 [481ms (9ms), 100%] - xxxx.save(java.lang.Long,java.util.List,java.util.List)
 +---0 [10ms, 2%, 2%] - xxxx..gen(java.util.List)
 `---18 [462ms, 96%, 96%] - xxxx..save(java.lang.Long,java.util.List,java.util.List)
     +---18 [11ms (10ms), 2%, 2%] - xxxx.select(java.lang.Long,java.lang.Boolean)
@@ -39,4 +38,5 @@ Welcome to the kprofiler wiki!
                     +---448 [25ms (4ms), 9%, 5%] - xxxx.BatchExecutorDaoImpl$1.process(java.util.List)
                     |   `---460 [3ms, 12%, 1%] - xxxx.EditDaoImpl$2.process(qlSession)
                     |       `---460 [3ms, 100%, 1%] - DaoImpl$2.process(SqlSession)
-                    `---473 [7ms (2ms), 2%, 1%] - xxxx.BatchExecutorDaoImpl$1.process(java.util.Lis`
+                    `---473 [7ms (2ms), 2%, 1%] - xxxx.BatchExecutorDaoImpl$1.process(java.util.Lis`> 
+</p>
